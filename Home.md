@@ -1,0 +1,10 @@
+Welcome to the Telecom-Customer-Churn-rate wiki!
+Here are the figures and plots generated using the code -
+![Distribution of target variable](https://www.kaggleusercontent.com/kf/6772715/eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..jZ-O4AzvLJ--Q2WK8DEEzA.S8tfUGkrp4vLmE7YvzsU4VPYCnRTjIQpGdDzxJt43KS6mwOYghGj9g2SxkbQjxgsowRT_6NixkOtDyI9SbTe29piurGySZmk0-uivY3-VLSHhRxg-PvSc2sg3NjWtT4nTRr-QUIlpsjtAOvC71SyCbD6LcLjlp6lR6pAQbQzQ6s.zncS_rNNxYgiSWcU3fEKVA/__results___files/__results___6_1.png)
+![Pie plot for target var](https://www.kaggleusercontent.com/kf/6772715/eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..jZ-O4AzvLJ--Q2WK8DEEzA.S8tfUGkrp4vLmE7YvzsU4VPYCnRTjIQpGdDzxJt43KS6mwOYghGj9g2SxkbQjxgsowRT_6NixkOtDyI9SbTe29piurGySZmk0-uivY3-VLSHhRxg-PvSc2sg3NjWtT4nTRr-QUIlpsjtAOvC71SyCbD6LcLjlp6lR6pAQbQzQ6s.zncS_rNNxYgiSWcU3fEKVA/__results___files/__results___6_2.png)
+
+Heatmap for correlation -
+![SNS correlation heatmap](https://www.kaggleusercontent.com/kf/6772715/eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..jZ-O4AzvLJ--Q2WK8DEEzA.S8tfUGkrp4vLmE7YvzsU4VPYCnRTjIQpGdDzxJt43KS6mwOYghGj9g2SxkbQjxgsowRT_6NixkOtDyI9SbTe29piurGySZmk0-uivY3-VLSHhRxg-PvSc2sg3NjWtT4nTRr-QUIlpsjtAOvC71SyCbD6LcLjlp6lR6pAQbQzQ6s.zncS_rNNxYgiSWcU3fEKVA/__results___files/__results___15_1.png)
+
+Plots for some of the categorical features with respect to 'Churn' (target feature).
+![Have a partner?](https://www.kaggleusercontent.com/kf/6772715/eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..jZ-O4AzvLJ--Q2WK8DEEzA.S8tfUGkrp4vLmE7YvzsU4VPYCnRTjIQpGdDzxJt43KS6mwOYghGj9g2SxkbQjxgsowRT_6NixkOtDyI9SbTe29piurGySZmk0-uivY3-VLSHhRxg-PvSc2sg3NjWtT4nTRr-QUIlpsjtAOvC71SyCbD6LcLjlp6lR6pAQbQzQ6s.zncS_rNNxYgiSWcU3fEKVA/__results___files/__results___16_1.png)
