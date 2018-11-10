@@ -1,8 +1,11 @@
 ****_Visualization of : distribution of target variable and other features w.r.t. to it, correlation between all features 
      and how high-correlation features relate to each other_****
-****There are several plots, all of which are not attached here. Please visit my Kaggle kernels section -> telco-customer- 
-    churn-prediction to view all the plots and figures. ****
-Here are some of the figures and plots generated using the code ( from .py file)
+
+**There are several plots, all of which are not attached here. Please visit my Kaggle kernels section -> telco-customer- 
+    churn-prediction to view all the plots and figures. **
+
+_Here are some of the figures and plots generated using the code ( from .py file)_
+
 **Bar and pie plots for distribution of categorical target feature**
 ![Distribution of target variable](https://www.kaggleusercontent.com/kf/6772715/eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..jZ-O4AzvLJ--Q2WK8DEEzA.S8tfUGkrp4vLmE7YvzsU4VPYCnRTjIQpGdDzxJt43KS6mwOYghGj9g2SxkbQjxgsowRT_6NixkOtDyI9SbTe29piurGySZmk0-uivY3-VLSHhRxg-PvSc2sg3NjWtT4nTRr-QUIlpsjtAOvC71SyCbD6LcLjlp6lR6pAQbQzQ6s.zncS_rNNxYgiSWcU3fEKVA/__results___files/__results___6_1.png)
 
