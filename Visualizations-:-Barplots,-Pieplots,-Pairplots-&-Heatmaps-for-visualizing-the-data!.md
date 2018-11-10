@@ -1,8 +1,8 @@
 ****_Visualization of : distribution of target variable and other features w.r.t. to it, correlation between all features 
      and how high-correlation features relate to each other_****
 
-**There are several plots, all of which are not attached here. Please visit my Kaggle kernels section -> telco-customer- 
-    churn-prediction to view all the plots and figures. **
+_Note : There are several plots, all of which are not attached here. Please visit my Kaggle account kernels/telco-customer- 
+    churn-prediction to view all the plots and figures._
 
 _Here are some of the figures and plots generated using the code ( from .py file)_
 
